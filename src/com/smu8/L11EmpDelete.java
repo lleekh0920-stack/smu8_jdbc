@@ -22,6 +22,8 @@ public class L11EmpDelete {
             conn.setAutoCommit(false);
             conn.commit();
             psPay.setInt(1,empno);
+            psEmp.setInt(1,empno);
+
             int update= psPay.executeUpdate();
             System.out.println("급여 기록 삭제 :"+ update);
 
