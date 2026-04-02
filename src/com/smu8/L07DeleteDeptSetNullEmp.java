@@ -28,6 +28,7 @@ public class L07DeleteDeptSetNullEmp {
                 psDEPT.setInt(1,DEPTNO);
                 int deptUpdate=psDEPT.executeUpdate();
             System.out.println("부서 삭제 수: "+deptUpdate);
+            //CONN.COMMIT();
 
 
 
