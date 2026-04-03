@@ -19,11 +19,9 @@ public class E07DetailEmpDto   {
                 emp.setEmpno(rs.getInt("empno"));
                 emp.setEname(rs.getString("ename"));
                 emp.setJob(rs.getString("job"));
-
                 emp.setMgr(rs.getObject("mgr",Integer.class));
                 emp.setHiredate(rs.getDate("hiredate"));
                 emp.setSal(rs.getDouble("sal"));
-
                 emp.setComm(rs.getObject("comm", Double.class));
                 emp.setDeptno(rs.getInt("deptno"));
             }

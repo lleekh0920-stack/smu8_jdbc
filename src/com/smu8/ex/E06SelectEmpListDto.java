@@ -19,25 +19,10 @@ public class E06SelectEmpListDto {
             emp.setEmpno(rs.getInt("empno"));
             emp.setEname(rs.getString("ename"));
             emp.setJob(rs.getString("job"));
-
-            int mgrValue=rs.getInt("mgr");
-            if(rs.wasNull()){
-                emp.setMgr(null);
-            } else{
-             emp.setMgr(mgrValue);
-            }
-
-
+            emp.setMgr(rs.getObject("mgr",Integer.class));
             emp.setHiredate(rs.getDate("hiredate"));
             emp.setSal(rs.getDouble("sal"));
-
-            double commValue=rs.getDouble("comm");
-            if(rs.wasNull()){
-                emp.setComm(null);
-            }else{
-            emp.setComm(commValue);
-            }
-
+            emp.setComm(rs.getObject("comm", Double.class));
             emp.setDeptno(rs.getInt("deptno"));
             empList.add(emp);
         }
