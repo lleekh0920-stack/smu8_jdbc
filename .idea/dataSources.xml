@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="@localhost/scott" uuid="ed194b62-e416-459b-8b5a-eba2deed107a">
+    <data-source source="LOCAL" name="@localhost/scott" uuid="4a5871f9-41cc-4f4a-8094-af625931891e">
       <driver-ref>oracle.19</driver-ref>
       <synchronize>true</synchronize>
       <auto-commit>false</auto-commit>
@@ -14,7 +14,7 @@
       </jdbc-additional-properties>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
-    <data-source source="LOCAL" name="@localhost/system" uuid="a9378aeb-dd1e-4a49-9eed-0c91a94ec761">
+    <data-source source="LOCAL" name="@localhost/system" uuid="cdd0fc5f-6f18-4362-aa57-50ad51a18bb2">
       <driver-ref>oracle.19</driver-ref>
       <synchronize>true</synchronize>
       <auto-commit>false</auto-commit>

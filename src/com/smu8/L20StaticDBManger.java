@@ -17,7 +17,7 @@ public class L20StaticDBManger {
     //접속 객체는상태가 계속 변하기 때문에 static으로 적합하지 않다.
     //접속 객체는 private 으로 막고 getConnection() 함수를 만들어서 새로 접속을 맺어서 반환 (캡슐화)
     ////////////////////////////// 사용권장하지 않는 코드 //////////////////////////////
-    public static Connection conn;
+    public static Connection conn; //static을 쓰는 이유 : 재사용
     static { // 생성자 처럼 jvm 실행시 static(클래스맴버)를 처리하는 블럭
         try {
             conn=DriverManager.getConnection(url,user,pw);
@@ -27,13 +27,15 @@ public class L20StaticDBManger {
 
     }
     ////////////////////////////// 사용권장하지 않는 코드 //////////////////////////////
+
+    ////////////////////////////// 사용 권장하는 코드 ///////////////////////////////
 //    private static Connection connection;
     // 호출 할 때마다 새로 커넥션을 만들어서 반환 !
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(url,user,pw);
 
     };
-
+    ////////////////////////////// 사용 권장하는 코드 ///////////////////////////////
 
     public static void main(String[] args) {
 
